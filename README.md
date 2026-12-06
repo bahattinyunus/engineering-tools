@@ -382,3 +382,7 @@ Projedeki algoritmaların doğrulanmasında aşağıdaki uluslararası standartl
 ## 📜 Lisans
 
 Bu proje **[MIT Lisansı](file:///g:/Diğer%20bilgisayarlar/Dizüstü%20Bilgisayarım/github%20repolarım/engineering-tools/LICENSE)** ile lisanslanmıştır. Açık kaynak kodlu olup eğitim, araştırma ve ticari projelerde serbestçe kullanılabilir, değiştirilebilir ve dağıtılabilir.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
